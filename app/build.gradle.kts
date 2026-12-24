@@ -1,3 +1,5 @@
+import com.diffplug.spotless.LineEnding
+
 plugins {
     application
     java
@@ -51,6 +53,7 @@ tasks.jacocoTestCoverageVerification {
 }
 
 spotless {
+    lineEndings = LineEnding.UNIX
     java {
         importOrder()
         removeUnusedImports()
