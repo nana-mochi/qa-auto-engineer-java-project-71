@@ -1,3 +1,5 @@
+.PHONY: build
+
 build:
 	./gradlew clean build
 
@@ -6,3 +8,12 @@ install:
 
 run-dist:
 	./build/install/app/bin/app
+
+lint:
+	./gradlew spotlessCheck
+
+test:
+	./gradlew test
+
+check:
+	./gradlew check
