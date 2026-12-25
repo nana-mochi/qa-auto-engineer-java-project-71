@@ -48,4 +48,7 @@ cd qa-auto-engineer-java-project-71
 <img width="1207" height="248" alt="image" src="https://github.com/user-attachments/assets/e1de232e-96de-46c2-8951-641931f41768" />
 
 
+Формат stylish:
+
+<img width="1223" height="576" alt="image" src="https://github.com/user-attachments/assets/a8bfdbd7-fe25-4c8d-a065-4c03bd2c2548" />
 
