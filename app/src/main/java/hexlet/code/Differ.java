@@ -1,7 +1,5 @@
 package hexlet.code;
 
-import com.fasterxml.jackson.core.type.TypeReference;
-import com.fasterxml.jackson.databind.ObjectMapper;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
@@ -13,8 +11,8 @@ import java.util.TreeSet;
 public class Differ {
 
   public static String generate(String filepath1, String filepath2) throws IOException {
-    Map<String, Object> data1 = readJson(filepath1);
-    Map<String, Object> data2 = readJson(filepath2);
+    Map<String, Object> data1 = readFile(filepath1);
+    Map<String, Object> data2 = readFile(filepath2);
 
     Set<String> keys = new TreeSet<>();
     keys.addAll(data1.keySet());
@@ -47,9 +45,17 @@ public class Differ {
     return result.toString();
   }
 
-  private static Map<String, Object> readJson(String filepath) throws IOException {
+  private static Map<String, Object> readFile(String filepath) throws IOException {
     String content = Files.readString(Path.of(filepath));
-    ObjectMapper mapper = new ObjectMapper();
-    return mapper.readValue(content, new TypeReference<>() {});
+    String format = getFormat(filepath);
+    return Parser.parse(content, format);
+  }
+
+  private static String getFormat(String filepath) {
+    int dotIndex = filepath.lastIndexOf('.');
+    if (dotIndex == -1 || dotIndex == filepath.length() - 1) {
+      throw new IllegalArgumentException("Unknown file format: " + filepath);
+    }
+    return filepath.substring(dotIndex + 1).toLowerCase();
   }
 }
