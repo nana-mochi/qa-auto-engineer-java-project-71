@@ -21,10 +21,7 @@ public class Differ {
 
     Map<String, DiffEntry> diff = buildDiff(data1, data2);
 
-    return switch (format.toLowerCase()) {
-      case "stylish" -> StylishFormatter.format(diff);
-      default -> throw new IllegalArgumentException("Unsupported format: " + format);
-    };
+    return Formatter.format(diff, format);
   }
 
   private static Map<String, DiffEntry> buildDiff(Map<String, Object> data1, Map<String, Object> data2) {
