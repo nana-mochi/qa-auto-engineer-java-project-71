@@ -43,7 +43,7 @@ cd qa-auto-engineer-java-project-71
 
 <img width="796" height="297" alt="image" src="https://github.com/user-attachments/assets/0022dbd7-9fc2-46dc-84bc-9c5b06de5928" />
 
-Сравнение плоских файлов (JSON):
+Сравнение плоских файлов (YAML):
 
 <img width="1207" height="248" alt="image" src="https://github.com/user-attachments/assets/e1de232e-96de-46c2-8951-641931f41768" />
 
