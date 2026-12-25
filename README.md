@@ -56,4 +56,9 @@ cd qa-auto-engineer-java-project-71
 
 <img width="1318" height="573" alt="image" src="https://github.com/user-attachments/assets/225c473b-0988-4ee5-9e4c-6e8c25ac27c0" />
 
+Вывод в json:
+
+<img width="956" height="1015" alt="image" src="https://github.com/user-attachments/assets/772adfac-5fcc-488e-a93c-63880bac212b" />
+<img width="942" height="947" alt="image" src="https://github.com/user-attachments/assets/dd2dd9fd-2ba4-4ab7-8d48-1f98b1a6cfc6" />
+
 
