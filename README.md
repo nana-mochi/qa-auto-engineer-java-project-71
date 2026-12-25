@@ -52,3 +52,8 @@ cd qa-auto-engineer-java-project-71
 
 <img width="1223" height="576" alt="image" src="https://github.com/user-attachments/assets/a8bfdbd7-fe25-4c8d-a065-4c03bd2c2548" />
 
+Плоский формат:
+
+<img width="1318" height="573" alt="image" src="https://github.com/user-attachments/assets/225c473b-0988-4ee5-9e4c-6e8c25ac27c0" />
+
+
