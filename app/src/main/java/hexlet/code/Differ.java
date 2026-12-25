@@ -15,7 +15,8 @@ public class Differ {
     return generate(filepath1, filepath2, "stylish");
   }
 
-  public static String generate(String filepath1, String filepath2, String format) throws IOException {
+  public static String generate(String filepath1, String filepath2, String format)
+      throws IOException {
     Map<String, Object> data1 = readFile(filepath1);
     Map<String, Object> data2 = readFile(filepath2);
 
@@ -24,7 +25,8 @@ public class Differ {
     return Formatter.format(diff, format);
   }
 
-  private static Map<String, DiffEntry> buildDiff(Map<String, Object> data1, Map<String, Object> data2) {
+  private static Map<String, DiffEntry> buildDiff(
+      Map<String, Object> data1, Map<String, Object> data2) {
     Set<String> keys = new TreeSet<>();
     keys.addAll(data1.keySet());
     keys.addAll(data2.keySet());
