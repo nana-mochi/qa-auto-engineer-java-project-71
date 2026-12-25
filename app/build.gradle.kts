@@ -5,7 +5,11 @@ plugins {
     java
     jacoco
     id("com.diffplug.spotless") version "6.25.0"
+    `maven-publish`
 }
+
+group = "hexlet.code"
+version = "1.0-SNAPSHOT"
 
 repositories {
     mavenCentral()
@@ -60,5 +64,13 @@ spotless {
         removeUnusedImports()
         googleJavaFormat("1.35.0")
         formatAnnotations()
+    }
+}
+
+publishing {
+    publications {
+        create<MavenPublication>("mavenJava") {
+            from(components["java"])
+        }
     }
 }
